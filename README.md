@@ -11,7 +11,7 @@ The source for **[praneethreddy.me](https://praneethreddy.me)** — a single-pag
 - **DeFi Solutions Developer · [Solidus Labs](https://www.solidus.io)** *(remote, Jul 2022 — present)*
   Architected the end-to-end on-chain monitoring system for **Circle (USDC)** across **CCTP, CCTP V2, and Circle Gateway**. Multi-version watchlist orchestration on **Databricks** with Docker-packaged Kubernetes workers. Snowflake pipelines, Solana ingestion, multiple **Flipside Crypto** data shares. Python microservices, Kafka, Redis, Elasticsearch.
 
-- **Founder · [doora.to](https://doora.to)** — memorable addresses for India. A single handle like `praneeth@home` resolves to a precise ±5 m location via India Post's DIGIPIN. No app, no signup.
+- **Founder · [doora.to](https://doora.to)** — memorable addresses for India. A single handle like `praneeth@home` resolves to a precise ±5 m location via India Post's DIGIPIN. Built on Next.js + TypeScript + Supabase (Postgres + Edge Functions), deployed on Vercel. No app, no signup.
 - **Founder · [orbitupi.com](https://orbitupi.com)** — a research-grade lens on India's UPI ecosystem.
 - **Founder · [bharatpayindex.com](https://bharatpayindex.com)** — a daily index of India's digital-payments health.
 - **Founder · [bytehashlabs.com](https://bytehashlabs.com)** — chain-agnostic smart-contract testing. web3con hackathon winner — 2nd place + Best dApp on Polygon ($11K total).
