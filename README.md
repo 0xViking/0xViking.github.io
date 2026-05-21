@@ -35,7 +35,7 @@ Daily power-user of AI-augmented engineering — Claude Code, Anthropic API, age
 
 ### Get in touch
 
-- 📍 Hyderabad, India · UTC+5:30
+- 📍 Bengaluru, India · UTC+5:30
 - ✉️ [praneeth6226@gmail.com](mailto:praneeth6226@gmail.com)
 - 🌐 [praneethreddy.me](https://praneethreddy.me) · [blog.praneethreddy.me](https://blog.praneethreddy.me)
 - 🐦 [twitter.com/0xViking](https://twitter.com/0xViking)
